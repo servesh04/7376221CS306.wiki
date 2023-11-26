@@ -4,5 +4,8 @@ Started a NodeJS Server
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/594a4dff-383d-4554-9d0d-d8317bafe9d1)
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/0380e24d-1c64-4beb-a3c6-b6ce876dd9a5)
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/076d5187-e23a-4f76-89a5-3f6c848b6e61)
+Created Angular App
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/755331da-b9d8-497e-bf57-011f4a4439ef)
+
 
 
