@@ -6,6 +6,9 @@ Started a NodeJS Server
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/076d5187-e23a-4f76-89a5-3f6c848b6e61)
 Created Angular App
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/755331da-b9d8-497e-bf57-011f4a4439ef)
+Changed default message
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/7bc7ba4f-5ef6-4aa4-82b0-a6c984159c3d)
+
 
 
 
