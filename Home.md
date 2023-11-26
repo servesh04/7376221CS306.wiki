@@ -8,6 +8,10 @@ Created Angular App
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/755331da-b9d8-497e-bf57-011f4a4439ef)
 Changed default message
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/7bc7ba4f-5ef6-4aa4-82b0-a6c984159c3d)
+Created a Express API
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/9d04c02b-b549-42ea-ba66-563c5d645e28)
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/e9bcf8e4-f97e-4606-a989-9af6f3f74c3f)
+
 
 
 
