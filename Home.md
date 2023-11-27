@@ -18,7 +18,8 @@ Created a new database and a collection
 Inserted Data
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/bd5a7821-8fd7-41a2-8d4a-4f12b938d3eb)
 Started a Express server
-![image](https://github.com/servesh04/7376221CS306/assets/143159757/788af318-0385-4d18-be53-5a665758f98a)
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/d7d92662-46b1-40fe-9d2f-1baedb4d81f4)
+
 
 
 
