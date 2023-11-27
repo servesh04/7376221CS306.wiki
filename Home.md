@@ -16,7 +16,8 @@ Downloaded MongoDB Compass
 Created a new database and a collection
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/55d84431-9277-484f-85bc-0487344c9b4f)
 Inserted Data
-![image](https://github.com/servesh04/7376221CS306/assets/143159757/ddd63a92-ae1b-43e0-84b3-b9b3b72a6283)
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/bd5a7821-8fd7-41a2-8d4a-4f12b938d3eb)
+
 
 
 
