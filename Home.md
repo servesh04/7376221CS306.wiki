@@ -19,6 +19,9 @@ Inserted Data
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/bd5a7821-8fd7-41a2-8d4a-4f12b938d3eb)
 Started a Express server
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/d7d92662-46b1-40fe-9d2f-1baedb4d81f4)
+API connected to the database
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/58fa7715-f2bb-43a6-97f8-f2722ac0328e)
+
 
 
 
