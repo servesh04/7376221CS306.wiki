@@ -21,6 +21,11 @@ Started a Express server
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/d7d92662-46b1-40fe-9d2f-1baedb4d81f4)
 API connected to the database
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/58fa7715-f2bb-43a6-97f8-f2722ac0328e)
+Downloaded PostMan
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/72974fac-5b82-4c32-ae0c-64e0e7fe23fa)
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/a97ae1b6-41da-4321-a4a2-cacd4e6b60f5)
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/c3423e1b-e373-4365-bba6-6a676012c6c0)
+
 
 
 
