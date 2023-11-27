@@ -13,6 +13,9 @@ Created a Express API
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/e9bcf8e4-f97e-4606-a989-9af6f3f74c3f)
 Downloaded MongoDB Compass
 ![image](https://github.com/servesh04/7376221CS306/assets/143159757/4bd6e066-9d21-4082-b813-3b1a16f90e9c)
+Created a new database and a collection
+![image](https://github.com/servesh04/7376221CS306/assets/143159757/55d84431-9277-484f-85bc-0487344c9b4f)
+
 
 
 
